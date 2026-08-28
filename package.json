@@ -1,0 +1,27 @@
+{
+  "name": "qualityai-project",
+  "version": "1.0.0",
+  "description": "Playwright smoke tests for a public company careers site",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:report": "npx playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CosmasE/QualityAI-Project.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/CosmasE/QualityAI-Project/issues"
+  },
+  "homepage": "https://github.com/CosmasE/QualityAI-Project#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.4.0"
+  }
+}
